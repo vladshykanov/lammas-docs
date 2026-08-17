@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lammas — theme documentation and support</title>
+<meta name="description" content="Documentation and support for the Lammas Shopify theme: setup, sections, settings, filtering, and how to get help.">
+<style>
+  :root {
+    --paper: #f4f2ec;
+    --ink: #20211d;
+    --muted: #63655b;
+    --line: #d7d3c7;
+    --accent: #28402c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 1.5rem; margin-bottom: 2.5rem; }
+  h1 { font-size: 2rem; margin: 0 0 .35rem; letter-spacing: .01em; }
+  h2 { font-size: 1.25rem; margin: 2.75rem 0 .75rem; }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .4rem; }
+  p, li { color: var(--ink); }
+  .lede { color: var(--muted); margin: 0; }
+  nav ul { list-style: none; padding: 0; margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+  nav a { color: var(--accent); }
+  a { color: var(--accent); }
+  code {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: .1em .35em;
+    font-size: .9em;
+  }
+  .note {
+    border-left: 3px solid var(--accent);
+    background: #fff;
+    padding: .85rem 1rem;
+    margin: 1.25rem 0;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #16181a; --ink: #f1efe9; --muted: #a9a89f; --line: #33352f; --accent: #e8dfcd; }
+    code, .note { background: #1e2022; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Lammas</h1>
+  <p class="lede">A Shopify theme for small growers, florists and studios that sell what they make. Documentation and support.</p>
+  <nav>
+    <ul>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#presets">Presets</a></li>
+      <li><a href="#home">Home page</a></li>
+      <li><a href="#collections">Collections and filtering</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#journal">Journal</a></li>
+      <li><a href="#navigation">Navigation</a></li>
+      <li><a href="#style">Colour and type</a></li>
+      <li><a href="#support">Support</a></li>
+    </ul>
+  </nav>
+</header>
+
+<h2 id="install">Installing the theme</h2>
+<p>From your Shopify admin, go to <strong>Online Store → Themes</strong>, add Lammas from the Theme Store, then <strong>Customize</strong>. Nothing needs to be set up before the theme works: every section falls back to sensible content, and empty sections hide themselves rather than leaving holes in the page.</p>
+<p>Lammas is an Online Store 2.0 theme. Every page is built from sections you can add, reorder and remove in the theme editor, including the header and footer.</p>
+
+<h2 id="presets">Presets</h2>
+<p>Lammas ships with two starting points. Switching preset changes colour and type only — it never moves your content or resets a section.</p>
+<table>
+  <tr><th>Preset</th><th>Made for</th></tr>
+  <tr><td><strong>Lammas</strong></td><td>Daylight and paper. A grower selling what was cut this week.</td></tr>
+  <tr><td><strong>Evening</strong></td><td>A dark, quieter palette. A studio taking orders for arrangements.</td></tr>
+</table>
+<p>Change preset in <strong>Theme settings → Presets</strong>. You can start from either and change any colour afterwards.</p>
+
+<h2 id="home">Setting up the home page</h2>
+<h3>Hero</h3>
+<p>One image, one sentence, one button. Upload a wide image (2400×1400 or larger). The text sits on a gradient scrim that follows the alignment you choose, so a photograph with its subject on one side keeps its colour on the other. Leave the image empty and the hero renders as a flat band using your accent colour.</p>
+<h3>Featured collection</h3>
+<p>Pick a collection and how many products to show. <em>Show second image on hover</em> uses each product's second image, so it is worth giving products two photographs.</p>
+<h3>Editorial band</h3>
+<p>An image beside a paragraph, with the image on the left or the right. Use it for the story a shop front would tell.</p>
+<h3>Collection list</h3>
+<p>Blocks that link to collections, each using that collection's own image. Set the image in <strong>Products → Collections</strong>, not in the theme.</p>
+
+<h2 id="collections">Collections and filtering</h2>
+<p>The collection page supports Shopify's faceted filtering and sorting. Filters come from Shopify's <strong>Search &amp; Discovery</strong> app — install it, then add filters under <strong>Search &amp; Discovery → Filters</strong>. Lammas renders whatever you enable there: availability, price range, product type, vendor, and any metafield or option filter.</p>
+<div class="note">
+  <p style="margin:0">The price filter is shown as two labelled fields with your store's currency symbol, not as raw parameters. If you sell in several currencies, the symbol follows the country the shopper has selected.</p>
+</div>
+<p>The same filters appear on the search results page. Predictive search runs as the shopper types and falls back to a normal search page without JavaScript.</p>
+
+<h2 id="products">Products</h2>
+<ul>
+  <li><strong>Media</strong> — images, video, external video and 3D models. Variant images switch with the variant.</li>
+  <li><strong>Variants</strong> — shown as buttons; unavailable combinations are marked rather than hidden.</li>
+  <li><strong>Accelerated checkout</strong> — the dynamic checkout button and Shop Pay Installments appear automatically when they are enabled in your payment settings.</li>
+  <li><strong>Pickup availability</strong> — shown when local pickup is set up for a location.</li>
+  <li><strong>Selling plans</strong> — subscription and pre-order options render on the product page and in the cart.</li>
+  <li><strong>Unit pricing</strong> — shown on cards, product pages and the cart when a unit price is set.</li>
+  <li><strong>Recommendations</strong> — related or complementary products, loaded after the page so they never delay it. Curate complementary products in Search &amp; Discovery.</li>
+</ul>
+
+<h2 id="journal">Journal</h2>
+<p>The blog templates support tags, pagination and comments. Article images are taken from the article's own featured image. Tag pages are linked from the blog index; there is nothing to configure in the theme.</p>
+
+<h2 id="navigation">Navigation</h2>
+<p>The header uses your menus from <strong>Content → Menus</strong> and supports two levels — a top-level item with a dropdown beneath it. On phones the same menu becomes a drawer. Country and language selectors appear when you have more than one market or published language.</p>
+
+<h2 id="style">Colour and type</h2>
+<p>Colours are set as five background and foreground pairs, so text contrast holds wherever a colour is used. Type uses two font families from Shopify's font library with independent size controls. Page width, page margin and corner radius are single settings that apply everywhere.</p>
+
+<h2 id="support">Support</h2>
+<p>Questions about setup, a bug, or something that does not look right:</p>
+<ul>
+  <li>Email <a href="mailto:a15352377@gmail.com">a15352377@gmail.com</a></li>
+  <li>Replies within two business days. Include your store address and, if it is about one page, a link to it.</li>
+</ul>
+<p>Theme updates are published through the Theme Store. Customisations you make in the theme editor are kept when you update; changes made to the theme's code are not, so keep a copy of anything you edit by hand.</p>
+
+<footer>
+  <p>Lammas theme · documentation and support · <a href="mailto:a15352377@gmail.com">a15352377@gmail.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
